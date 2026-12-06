@@ -48,7 +48,7 @@ export const HabitsProvider: React.FC<{ children: ReactNode }> = ({ children }) 
 
   const value = useMemo(
     () => ({ habits, dispatch, loading, error, reload }),
-    [habits, loading, error, reload]
+    [habits, loading, error, reload, dispatch]
   );
 
   return <HabitsContext.Provider value={value}>{children}</HabitsContext.Provider>;
