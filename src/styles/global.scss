@@ -1,0 +1,27 @@
+:root {
+  --primary-color: #10b981;
+  --primary-dark: #0f766e;
+  --secondary-color: #1a202c;
+  --background-color: #f7fafc;
+  --text-color: #4a5568;
+  --card-radius: 16px;
+  --card-shadow: 0 8px 24px rgba(26, 32, 44, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: var(--background-color);
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+  font-family: inherit;
+}
